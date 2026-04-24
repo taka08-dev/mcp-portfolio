@@ -1,0 +1,70 @@
+@keyframes infinity-flow{
+    from{
+        transform: translateX(0);
+    }to{
+        transform: translateX(-100%);
+    }
+}
+@keyframes infinity-flow-l{
+    from{
+        transform: translateX(-100%);
+    }to{
+        transform: translateX(0);
+    }
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }to{
+        opacity: 1;
+    }
+}
+@keyframes slideIn {
+    0% {
+      transform: translateX(140px);
+      opacity: 0;
+    }
+    50% {
+      transform: translateX(0);
+    }
+    65% {
+      transform: translateX(30px);
+    }
+    100% {
+      transform: translateX(0);
+    }
+    20%,100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes bounce {
+    0% {
+      transform: translateY(-100px) scale(1, 1);
+      opacity: 0;
+    }
+    40% {
+      transform: translateY(0) scale(1, 1);
+      opacity: 1;
+    }
+    50% {
+      /* 着地: 横に潰れる */
+      transform: translateY(0) scale(1.2, 0.8);
+    }
+    60% {
+      /* 少し浮く */
+      transform: translateY(-20px) scale(1, 1);
+    }
+    100% {
+      /* 再度着地 */
+      transform: translateY(0) scale(1, 1);
+    }
+  }
+  @keyframes animate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+  }
