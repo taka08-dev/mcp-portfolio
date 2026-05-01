@@ -512,18 +512,26 @@ body {
 }
 
 .concept {
-  background: url(../img/about/bg-img.webp) no-repeat center/cover;
-  background-attachment: fixed;
+  background-image: url(../img/about/bg-img.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: scroll;
   position: relative;
   overflow: hidden;
+}
+@media screen and (min-width: 768px) {
+  .concept {
+    background-attachment: fixed;
+  }
 }
 .concept__bg {
   background: -webkit-gradient(linear, left top, left bottom, from(rgba(255, 255, 255, 0.5)));
   background: linear-gradient(rgba(255, 255, 255, 0.5));
 }
 .concept__content {
-  padding-top: 300px;
-  padding-bottom: 300px;
+  padding-top: 100px;
+  padding-bottom: 100px;
   height: auto;
 }
 @media screen and (min-width: 768px) {
@@ -544,7 +552,7 @@ body {
   -webkit-box-pack: start;
       -ms-flex-pack: start;
           justify-content: flex-start;
-  gap: 300px;
+  gap: 100px;
 }
 @media screen and (min-width: 768px) {
   .concept__content__inner {
@@ -599,10 +607,9 @@ body {
   }
 }
 .concept__text p:first-child {
-  margin-bottom: 640px;
-  text-align: left;
+  margin-bottom: 60px;
 }
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 900px) {
   .concept__text p:first-child {
     margin-bottom: 800px;
   }

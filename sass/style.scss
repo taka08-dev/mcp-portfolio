@@ -312,18 +312,25 @@
 }
 
 .concept{
-    background: url(../img/about/bg-img.webp) no-repeat center/cover ;
-    background-attachment: fixed;
+    background-image: url(../img/about/bg-img.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: scroll;
     position: relative;
     overflow: hidden;
+
+    @include mq(md) {
+      background-attachment: fixed;
+    }
     &__bg{
         background: linear-gradient(rgba(255, 255, 255, 0.5));
     }
     &__wrap{
     }
     &__content{
-        padding-top: 300px;
-        padding-bottom: 300px;
+        padding-top: 100px;
+        padding-bottom: 100px;
         height: auto;
 
         @include mq(md){
@@ -336,7 +343,7 @@
             display: flex;
             flex-direction: column;
             justify-content: flex-start;
-            gap: 300px;
+            gap: 100px;
 
             @include mq(md){
                 padding-right: 30px;
@@ -384,10 +391,9 @@
         p{
             
             &:first-child{
-                margin-bottom: 640px;
-                text-align: left;
+                margin-bottom: 60px;
 
-                @include mq(md){
+                @include mq(lg){
                     margin-bottom: 800px;
                 }
 
