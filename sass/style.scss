@@ -313,13 +313,9 @@
 
 .concept{
     background: url(../img/about/bg-img.webp) no-repeat center/cover ;
-    background-attachment: scroll;
+    background-attachment: fixed;
     position: relative;
     overflow: hidden;
-
-    @include mq(lg) {
-        background-attachment: fixed;
-    }
     &__bg{
         background: linear-gradient(rgba(255, 255, 255, 0.5));
     }
